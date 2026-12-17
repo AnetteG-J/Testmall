@@ -1,6 +1,6 @@
 Logical: StockholmGenomicProcedureNucleicAcidSequencing
 Parent: Procedure
-Id: stockholm-genomic-procedure-nucleic-acid-sequencing
+Id: model-stockholm-genomic-procedure-nucleic-acid-sequencing
 Title: "Stockholm Nucleic Acid Sequencing"
 Description: "Procedure profile for nucleic acid sequencing performed within the laboratory process of a genomic case, including platform/tool traceability and produced result file links."
 * ^version = "1.0.0-alpha.1"
